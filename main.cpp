@@ -77,7 +77,7 @@ void DrawGame()
     {
 
         // DrawText("Score:", 250 , 400, 30, PURPLE);
-        DrawText("[ESC] To Menu ", 0, 405, 20, PURPLE);
+        DrawText("[ESC] To Exit ", 0, 405, 20, PURPLE);
         DrawText(TextFormat("Score:%03i", score), 250, 400, 30, PURPLE);
 
         DrawCircle(appleX + 12, appleY + 12, 10, RED); //+12 because the circle strt from the center while the sqaure mad from top-left corner
